@@ -1,0 +1,6 @@
+{
+  "name": "HerbScan AI",
+  "description": "Dorivor o‘simliklarni sun’iy intellekt yordamida aniqlash va tasdiqlangan botanik ma’lumotlar platformasi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
